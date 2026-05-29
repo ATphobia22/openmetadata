@@ -610,7 +610,7 @@ qdrant-client==1.13.2
 reactivex==4.0.4
 readme_renderer==44.0
 redis==5.2.1
-redshift-connector==2.1.5
+redshift-connector==2.1.14
 referencing==0.36.2
 regex==2024.11.6
 requests-file==2.1.0

@@ -593,7 +593,7 @@ qdrant-client==1.16.2
 ray==2.47.1
 reactivex==4.1.0
 redis==6.4.0
-redshift-connector==2.1.7
+redshift-connector==2.1.14
 referencing==0.37.0
 regex==2026.1.15
 requests-file==3.0.1
